@@ -190,6 +190,9 @@ h1 {
 .premises {
   margin-top: 36px;
 }
+.premises img {
+  width: 100%;
+}
 
 /* Home-page map */
 
