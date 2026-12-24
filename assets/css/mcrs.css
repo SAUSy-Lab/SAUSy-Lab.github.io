@@ -1,0 +1,105 @@
+/* only for the MCRS page-- shared site styles are in site.css. */
+
+.seminar-info {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 8px 28px;
+  margin: 32px 0 0;
+  padding-top: 24px;
+  border-top: 1px solid var(--rule);
+  font-size: 14px;
+}
+.seminar-info dt {
+  color: var(--muted);
+}
+.seminar-info dd {
+  margin: 0;
+  color: var(--ink);
+}
+
+.seminars {
+  margin-top: 48px;
+}
+.seminars h2 {
+  font-size: 24px;
+}
+
+.seminar {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr) 104px;
+  gap: 0 32px;
+  align-items: start;
+  margin-top: 24px;
+  padding-top: 28px;
+  border-top: 1px solid var(--rule);
+}
+.seminar-date {
+  margin: 0;
+  padding-top: 4px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.seminar-date time {
+  display: block;
+  color: var(--ink);
+}
+.seminar h3 {
+  font-size: 20px;
+  line-height: 1.45;
+}
+.seminar-number {
+  color: var(--accent);
+}
+.seminar-speaker {
+  margin: 8px 0 0;
+  font-size: 14px;
+}
+.seminar-speaker a {
+  color: var(--accent);
+}
+.seminar-speaker span {
+  display: block;
+  font-size: 13px;
+  color: #5d636c;
+}
+.seminar-photo {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 50% 25%;
+  border-radius: 2px;
+}
+
+.seminar details {
+  margin-top: 14px;
+  font-size: 14px;
+}
+.seminar summary {
+  width: max-content;
+  color: var(--accent);
+  cursor: pointer;
+}
+.seminar details p {
+  margin: 12px 0 0;
+}
+
+@media (max-width: 600px) {
+  .seminar-info {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+  .seminar-info dd {
+    margin-bottom: 12px;
+  }
+  .seminar {
+    grid-template-columns: minmax(0, 1fr) 72px;
+    gap: 8px 20px;
+  }
+  .seminar-date {
+    grid-column: 1 / -1;
+  }
+  .seminar-date time {
+    display: inline;
+    margin-right: 8px;
+  }
+}

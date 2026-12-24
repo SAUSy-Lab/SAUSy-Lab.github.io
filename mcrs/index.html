@@ -7,7 +7,7 @@ layout: null
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Mobility and Cities Research Seminar | SAUSy Lab</title>
-    {% include seo.html title="Mobility and Cities Research Seminar" description="The Mobility and Cities Research Seminar (MCRS), hosted by the SAUSy Lab at the University of Toronto." %}
+    {% include seo.html title="Mobility and Cities Research Seminar" description="The Mobility and Cities Research Seminar (MCRS) is an interdisciplinary series on cities, mobility, accessibility and urban systems at the University of Toronto." %}
     <link rel="icon" href="../assets/img/logo.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -16,6 +16,7 @@ layout: null
       href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;500;600;700&display=swap"
     />
     <link rel="stylesheet" href="../assets/css/site.css" />
+    <link rel="stylesheet" href="../assets/css/mcrs.css" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -44,6 +45,82 @@ layout: null
 
       <main id="main">
         <h1>Mobility and Cities Research Seminar</h1>
+        <p class="lede">
+          The <strong>Mobility and Cities Research Seminar (MCRS)</strong> is an
+          interdisciplinary seminar series that aims to foster collaboration,
+          strengthen research capacity, and create a supportive environment for
+          discussing research on cities, mobility, accessibility, and urban
+          systems across the University of Toronto.
+        </p>
+        <p>
+          The seminar will provide a regular forum where graduate students,
+          postdoctoral fellows, research staff, and faculty can present research
+          at different stages of development, from early ideas and
+          methodological challenges to completed manuscripts and grant
+          proposals, and receive constructive feedback from colleagues with
+          diverse disciplinary backgrounds.
+        </p>
+
+        <dl class="seminar-info">
+          <dt>When</dt>
+          <dd>Fridays, every two weeks, 1–2 pm or 2–3 pm</dd>
+          <dt>Where</dt>
+          <dd>Sidney Smith Hall, room 5016G, and on Zoom</dd>
+          <dt>Who</dt>
+          <dd>
+            Graduate students, postdocs and faculty from all three campuses
+            interested in and working on mobility and cities
+          </dd>
+          <dt>Present</dt>
+          <dd>
+            <a
+              href="https://docs.google.com/document/d/1DNFEcHY2kdPflEfvf9mMx_IRn4tNEJ7x/edit?usp=sharing"
+              >More information and registration form</a
+            >
+          </dd>
+          <dt>Contact</dt>
+          <dd>
+            <a href="mailto:i.tiznadoaitken@utoronto.ca">Ignacio Tiznado-Aitken</a>,
+            <a href="mailto:frederic.cournoyer@mail.utoronto.ca">Frédéric Cournoyer</a>
+          </dd>
+        </dl>
+
+        <section class="seminars" aria-labelledby="seminars">
+          <h2 id="seminars">Seminars</h2>
+          {%- assign talks = site.data.mcrs | sort: "date" | reverse %}
+          {%- for talk in talks %}
+          {%- assign person = site.data.students | where: "id", talk.speaker | first %}
+          <article class="seminar">
+            <p class="seminar-date">
+              <time datetime="{{ talk.date | date: "%Y-%m-%d" }}">{{ talk.date | date: "%B %-d, %Y" }}</time>
+              {%- if talk.time %}
+              <span>{{ talk.time }}</span>
+              {%- endif %}
+            </p>
+            <div class="seminar-body">
+              <h3><span class="seminar-number">#{{ talk.number }}</span> {{ talk.title | escape }}</h3>
+              <p class="seminar-speaker">
+                <a href="../{{ person.profilePath }}">{{ person.name | escape }}</a>
+                <span>{{ talk.role | escape }}</span>
+              </p>
+              {%- if talk.abstract %}
+              <details>
+                <summary>Abstract</summary>
+                {{ talk.abstract | markdownify }}
+              </details>
+              {%- endif %}
+            </div>
+            <img
+              class="seminar-photo"
+              src="../{{ person.photo.src }}"
+              alt=""
+              width="{{ person.photo.width }}"
+              height="{{ person.photo.height }}"
+              loading="lazy"
+            />
+          </article>
+          {%- endfor %}
+        </section>
       </main>
 
       <footer class="site-footer">

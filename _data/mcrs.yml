@@ -1,0 +1,34 @@
+# MCRS talks. speaker is the person's id in students.json; time and abstract are optional.
+
+- number: 1
+  title: "Contemporary Urban Accessibility Frontiers: from Planar to Volumetric, from Human to More-than-Human, and from Single to Multi-purpose Accessibility"
+  speaker: ka-yiu-ng
+  role: "PhD Candidate, University of Hong Kong"
+  date: 2026-11-20
+  time: 2–3 pm
+  abstract: |
+    Urban accessibility is central to equitable, sustainable, and liveable cities. However, dominant frameworks remain misaligned with the volumetric, relational, and multispecies realities of contemporary urban life. This PhD research critically reframes accessibility through three interconnected transitions: from planar (2D) to volumetric (3D), from human to more-than-human, and from single-purpose to multi-purpose accessibility.
+
+    **From Planar to Volumetric:** First, the study addresses limitations of traditional 2D and 2.5D network models that overlook complex multi-layered urban connections. It proposes the development of an open-source 3D geospatial package in R and QGIS tailored for 3D geometric operations and accessibility measurements. Complementing this, the research advances an ontology of errors associated with 2D, 2.5D, and 3D models, enabling more realistic and accurate accessibility assessments.
+
+    **From Human to More-than-Human:** Second, the thesis integrates insights from New Animal Geography and Transport Geography to examine how more-than-human actors, particularly pets, shape the accessibility of people. Focusing on Hong Kong’s ongoing debates about pet-friendly public transportation, this thesis will examine the complexity of public perception regarding pet-friendly public transportation and how it intertwines with the agency of companion animals. Additionally, this thesis incorporates advanced 3D accessibility analyses to simulate the social and environmental implications of various pet-friendly transportation scenarios.
+
+    **From Single to Multi-purpose:** Third, the study challenges single-purpose accessibility metrics by embracing the trip-chaining nature of everyday mobility. It compares aggregated single-purpose indices with novel multi-purpose accessibility measures to better evaluate 15-minute city concepts. Applying this framework, the thesis will assess Hong Kong’s accessibility landscape and critically appraise its status as a 15-minute city. A cross-regional comparison will further illuminate how multi-purpose metrics can unravel a different perspective of 15-minute city measurements.
+
+    By integrating volumetric modelling, multispecies perspectives, and multi-purpose analysis, this research advances theoretically rich and methodologically innovative tools for urban planning. It aims to support evidence-based policy and foster more inclusive, sustainable cities that recognise the complex realities of urban life.
+
+- number: 2
+  title: "The Commuting and Health Study: Methods and Data"
+  speaker: nicole-hoh
+  role: "MA Student, University of Toronto"
+  date: 2026-12-04
+  time: 2–3 pm
+
+- number: 3
+  title: "Examining Physical-Virtual Hybridization from a Time-Geographic Perspective"
+  speaker: chunjiang-li
+  role: "Postdoctoral Fellow, University of Toronto"
+  date: 2026-12-11
+  time: 2–3 pm
+  abstract: |
+    Digitalization has transformed how we perform daily activities across space and time. Earlier studies of daily activities and travel have often treated digital technology as an exogenous factor outside the urban activity system, thereby separating online and offline activities. However, this distinction has become unrealistic and impractical as digital technologies are increasingly integrated into everyday life. More recent studies have proposed the concept of physical-virtual hybridization to move beyond the separation and guide research on daily activities in the post-pandemic age. In this talk, I will present a series of my studies on physical-virtual hybridization, covering three topics: (1) proposing the concepts of the virtual space activity system and the physical-virtual hybrid activity system, as well as three dimensions for understanding hybridization, i.e., hybrid activities, hybrid grounds, and hybrid sequences; (2) developing the time-geographic approach for visualizing, measuring, and surveying physical-virtual hybridization in daily activities; (3) empirical studies of physical-virtual hybridization using Beijing activity diary survey data, Chinese Time Use data, and Toronto mobility survey data. The empirical findings demonstrate the prevalence of physical-virtual hybridization across all domains of daily activities, particularly hybrid grounds. Moreover, daily activities are more likely to decouple from conventional space-time locations and recouple with relational space-time locations as hybrid levels increase, suggesting different relationships between the built environment and everyday activities in the digital era. Overall, daily activities have become increasingly hybrid, and studies of human-environment interactions should reconsider existing theories and assumptions when applied to the context of high hybridity.
